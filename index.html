@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nanda — Perfumaria</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <span class="brand-name">Nanda</span>
+        <span class="brand-tag">perfumaria · makes · acessórios</span>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button id="open-cart" class="cart-btn" aria-label="Abrir carrinho">🛒 <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>Beleza que cuida de você</h1>
+          <p>Produtos naturais e eficazes para sua rotina de cuidados. Entrega rápida e segura.</p>
+          <a class="btn primary" href="#produtos">Ver produtos</a>
+        </div>
+        <div class="hero-media">
+          <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=900&q=80" alt="Produtos de beleza">
+        </div>
+      </div>
+    </section>
+
+    <!-- Products -->
+    <section id="produtos" class="cards container">
+      <h2>Nossos Produtos</h2>
+
+      <div class="grid" id="product-grid">
+
+        <!-- 1 Floratta Red -->
+        <article class="card">
+          <img class="produto-img" src="https://imgs.search.brave.com/FU9YTSeACZRyipC5erT8NuGNxQewG2e8bTGRPyeh-Vw/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NjFXWjg0alUzZ0wu/anBn" alt="Floratta Red">
+          <h3>Floratta Red</h3>
+          <p class="price"><span class="old">R$ 159,90</span> <span class="now">R$ 139,90</span></p>
+          <p class="desc">Fragrância sofisticada, toque suave.</p>
+          <button class="btn add-to-cart" data-name="Floratta Red" data-price="139.90">Adicionar ao carrinho</button>
+        </article>
+
+        <!-- 2 Refil Cuide-se bem Nuvem -->
+        <article class="card">
+          <img class="produto-img" src="https://imgs.search.brave.com/RMynTOjvXbxpFIHJu5H7K58-kb-9DyiAbuItGWy8dWg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzJY/Xzg0MTE1MS1NTEI4/NzU4MzM1MDI1Nl8w/NzIwMjUtRS53ZWJw" alt="Refil Cuide-se bem Nuvem">
+          <h3>Refil Cuide-se Bem Nuvem</h3>
+          <p class="price"><span class="old">R$ 57,90</span> <span class="now">R$ 39,90</span></p>
+          <p class="desc">Refil econômico com hidratação leve.</p>
+          <button class="btn add-to-cart" data-name="Refil Cuide-se Bem Nuvem" data-price="39.90">Adicionar ao carrinho</button>
+        </article>
+
+        <!-- 3 Hidratante Cuide-se bem Bob esponja -->
+        <article class="card">
+          <img class="produto-img" src="https://imgs.search.brave.com/4MZhT_S-hXMJDkjbStX6cZAxOpFowphdZfljOAc3UlM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9yZXMu/Y2xvdWRpbmFyeS5j/b20vYmVsZXphLW5h/LXdlYi9pbWFnZS91/cGxvYWQvd18xNTAw/LGZfYXV0byxmbF9w/cm9ncmVzc2l2ZSxx/X2F1dG86ZWNvLHdf/ODAwL3YxL2ltYWdl/bnMvcHJvZHVjdC9C/NTY0NDYvNGM3MjZk/NDQtYjVkNC00Njdj/LThiNTctZTJiMWVi/MTZjNWE3LWJvdC01/NjQ0Ni1jdWlkZS1z/ZS1iZW0tYm9iLWVz/cG9qYS1jcmVtZS1o/aWRyYXRhbnRlLTQw/MG1sLWZyb250YWwt/MDEuanBn" alt="Hidratante Bob Esponja">
+          <h3>Hidratante Cuide-se Bem Bob Esponja</h3>
+          <p class="price"><span class="old">R$ 75,90</span> <span class="now">R$ 59,90</span></p>
+          <p class="desc">Textura leve e aroma divertido.</p>
+          <button class="btn add-to-cart" data-name="Hidratante Bob Esponja" data-price="59.90">Adicionar ao carrinho</button>
+        </article>
+
+        <!-- 4 Hidratante Cuide-se bem Nuvem -->
+        <article class="card">
+          <img class="produto-img" src="https://imgs.search.brave.com/8AcWAKodH9ExaGuKrG42PFTShpieBQ3lniRlLTDILuY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9tLm1l/ZGlhLWFtYXpvbi5j/b20vaW1hZ2VzL0kv/NDE5b0txVDFleUwu/anBn" alt="Hidratante Cuide-se Bem Nuvem">
+          <h3>Hidratante Cuide-se Bem Nuvem</h3>
+          <p class="price"><span class="old">R$ 72,90</span> <span class="now">R$ 59,90</span></p>
+          <p class="desc">Aroma suave e hidratação prolongada.</p>
+          <button class="btn add-to-cart" data-name="Hidratante Nuvem" data-price="59.90">Adicionar ao carrinho</button>
+        </article>
+
+        <!-- 5 Hidratante NativaSPA Ameixa -->
+        <article class="card">
+          <img class="produto-img" src="https://imgs.search.brave.com/h2vOngwylGdb3vX2CREH-Cx7rPJL3nAx-37sG85JE9s/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9yZXMu/Y2xvdWRpbmFyeS5j/b20vYmVsZXphLW5h/LXdlYi9pbWFnZS91/cGxvYWQvd18xNTAw/LGZfYXV0byxmbF9w/cm9ncmVzc2l2ZSxx/X2F1dG86ZWNvLHdf/ODAwL3YxL2ltYWdl/bnMvcHJvZHVjdHMv/QjQ4MjgyL0xvJUMz/JUE3JUMzJUEzby1I/aWRyYXRhbnRlLURl/c29kb3JhbnRlLUNv/cnBvcmFsLU5hdGl2/YS1TUEEtQW1laXhh/LmpwZw" alt="NativaSPA Ameixa">
+          <h3>Hidratante NativaSPA Ameixa</h3>
+          <p class="price"><span class="old">R$ 86,90</span> <span class="now">R$ 69,90</span></p>
+          <p class="desc">Pele macia e perfume intenso.</p>
+          <button class="btn add-to-cart" data-name="NativaSPA Ameixa" data-price="69.90">Adicionar ao carrinho</button>
+        </article>
+
+        <!-- 6 Refil Hidratante Lily acetinado -->
+        <article class="card">
+          <img class="produto-img" src="https://imgs.search.brave.com/ryh4bq7Yui2SopYPVtwDmYHTGdkLflQ2Goj-UwhywtU/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9odHRw/Mi5tbHN0YXRpYy5j/b20vRF9RX05QXzJY/Xzg4MjI2NS1NTEI0/OTM2NjkzNDM3OF8w/MzIwMjItRS1yZWZp/bC1jcmVtZS1hY2V0/aW5hZG8taGlkcmF0/YW50ZS1jb3Jwb3Jh/bC1saWx5LW8tYm90/aWNhcmlvLndlYnA" alt="Refil Lily">
+          <h3>Refil Hidratante Lily Acetinado</h3>
+          <p class="price"><span class="now">R$ 99,90</span></p>
+          <p class="desc">Acabamento acetinado e hidratação intensa.</p>
+          <button class="btn add-to-cart" data-name="Refil Lily Acetinado" data-price="99.90">Adicionar ao carrinho</button>
+        </article>
+
+        <!-- 7 Hidratante Corporal Liz -->
+        <article class="card">
+          <img class="produto-img" src="https://imgs.search.brave.com/jRdQu4ZWJieQmmVa0PSVtI7JzjVdQDiGUZ64MOe7XWo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pMC53/cC5jb20vb2JvdGlj/YXJpb2J5bHVkaWFu/ZS5jb20vd3AtY29u/dGVudC91cGxvYWRz/LzIwMjIvMDcvU2xp/ZGUyMS53ZWJwP2Zp/dD04MDAsODAwJnNz/bD0x" alt="Hidratante Liz">
+          <h3>Hidratante Corporal Liz</h3>
+          <p class="price"><span class="now">R$ 69,90</span></p>
+          <p class="desc">Hidratação diária e fragrância elegante.</p>
+          <button class="btn add-to-cart" data-name="Hidratante Liz" data-price="69.90">Adicionar ao carrinho</button>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="sobre" class="container about">
+      <h2>Sobre a Nanda</h2>
+      <p>Somos uma marca apaixonada por ingredientes naturais. Criamos produtos com rigor técnico e cuidado humano.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contato" class="container contact">
+      <h2>Contato</h2>
+      <p>Para dúvidas, pedidos ou parcerias: <a href="mailto:nandaperfumaria1@gmail.com">nandaperfumaria1@gmail.com</a></p>
+    </section>
+  </main>
+
+  <!-- Cart Sidebar -->
+  <aside id="cart-drawer" class="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h3>Seu carrinho</h3>
+      <button id="close-cart" class="btn close">✕</button>
+    </div>
+    <ul id="cart-items" class="cart-items"></ul>
+
+    <div class="cart-footer">
+      <div class="cart-total">Total: <strong id="cart-total">R$ 0,00</strong></div>
+      <button id="checkout" class="btn primary checkout">Finalizar no WhatsApp</button>
+    </div>
+  </aside>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Nanda — Todos os direitos reservados • contato: <a href="mailto:nandaperfumaria1@gmail.com">nandaperfumaria1@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
